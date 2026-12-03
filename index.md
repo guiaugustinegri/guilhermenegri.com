@@ -1,8 +1,8 @@
 # Guilherme Negri
 
-Especialista em Crescimento de Startups. Site oficial: https://guilhermenegri.com/
+Fundador da Tração.Online. Site oficial: https://guilhermenegri.com/
 
-Ajudo startups a validar produtos e construir crescimento previsível da primeira venda ao scale-up. Mais de 300 startups atendidas.
+Consultoria de growth e experimentação para startups, da primeira venda ao scale-up. Fundei 4 empresas, vendi 2 e já trabalhei com mais de 300 startups.
 
 ## Atuação
 
@@ -16,7 +16,7 @@ Para startups que já iniciaram aderência de mercado, eu ajudo a estruturar má
 
 ## Minha Jornada
 
-Fundador de quatro empresas de tecnologia, percorri o ciclo de validação, primeiros clientes e pivôs. Dessa prática nasceu o Growth Path, um sistema de diagnóstico que decompõe o crescimento em atrair o público certo, converter interesse em negócio e manter clientes no longo prazo. A Tração.Online (https://www.tracao.online/) é a consultoria onde esse trabalho acontece.
+Fundei 4 empresas, contando a Tração, e vendi 2. Percorri o ciclo de validação, primeiros clientes e pivôs. Dessa prática nasceu o Growth Path, um sistema de diagnóstico que decompõe o crescimento em atrair o público certo, converter interesse em negócio e manter clientes no longo prazo. A Tração.Online (https://www.tracao.online/) é a consultoria onde esse trabalho acontece.
 
 ## Livro
 

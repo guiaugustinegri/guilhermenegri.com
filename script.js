@@ -176,16 +176,20 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     
-// Vídeo do topo só depois da página carregar: a foto (poster) aparece primeiro e o vídeo não disputa a banda com ela
+// Vídeo do topo só 1,5 s depois da página carregar: o retrato leve (img.hero-poster) é o LCP e o vídeo
+// entra por cima, com fade, quando começa a tocar. Sem vídeo (economia de dados, movimento reduzido), fica o retrato.
 window.addEventListener('load', function() {
-    const video = document.querySelector('.hero-video');
+    const video = document.querySelector('video.hero-video');
     const fonte = video && video.querySelector('source[data-src]');
     const economia = navigator.connection && navigator.connection.saveData;
     if (!fonte || economia || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    fonte.src = fonte.dataset.src;
-    video.load();
-    const tocando = video.play();
-    if (tocando && tocando.catch) tocando.catch(function() {});
+    setTimeout(function() {
+        video.addEventListener('playing', function() { video.classList.add('tocando'); }, { once: true });
+        fonte.src = fonte.dataset.src;
+        video.load();
+        const tocando = video.play();
+        if (tocando && tocando.catch) tocando.catch(function() {});
+    }, 1500);
 });
 
 // Refino (18/11/2026): barra de leitura no menu e luz que segue o mouse nos cartões
